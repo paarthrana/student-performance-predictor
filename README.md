@@ -47,6 +47,17 @@ student-performance-predictor/
 ```
 
 ---
+## Dataset
+
+Dataset: Student Performance Factors
+
+Source: Kaggle
+
+License: CC0 / MIT (depending on the original dataset source)
+
+This project is intended for educational and portfolio purposes.
+
+---
 
 ## ⚙️ Technologies Used
 
